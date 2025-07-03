@@ -1,0 +1,2 @@
+D:/localsend-main/localsend-main/app/android/app/.cxx/RelWithDebInfo/621v4p10/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/localsend-main/localsend-main/app/android/app/.cxx/RelWithDebInfo/621v4p10/arm64-v8a/CMakeFiles/rebuild_cache.dir
